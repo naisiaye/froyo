@@ -1,0 +1,1 @@
+const froyoFlavor =prompt("Please pick a flavor");
